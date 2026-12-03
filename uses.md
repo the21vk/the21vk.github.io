@@ -10,7 +10,10 @@ This is a list of what I use day to day, mostly for running and analysing plasma
 
 ## Computer
 
-- **MacBook Pro 13" (M1, 2020, 16 GB):** my one machine for writing, coding and analysis. The heavy simulation runs go to the clusters below over SSH.
+- **MacBook Pro 13" (M1, 2020, 16 GB):** my personal machine for writing, coding and analysis.
+- **Dell Latitude 3420 (16 GB, [Linux Mint](https://linuxmint.com/)):** my work laptop. It stays docked in the office, and I work on it remotely through an SSH tunnel and [VS Code Server](https://code.visualstudio.com/docs/remote/vscode-server).
+
+The heavy simulation runs go to the clusters below over SSH.
 
 ## HPC clusters
 
