@@ -123,6 +123,8 @@ navigation_header:
   url: /publications/
 - title: Bio
   url: /bio/
+- title: Uses
+  url: /uses/
 
 social_links: # Appears in sidebar. Set the urls then uncomment and comment out as desired
   Email (institute): mailto:vinay.kumar@icts.res.in
