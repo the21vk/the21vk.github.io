@@ -13,6 +13,6 @@ I work on fluid and plasma dynamics, mostly in astrophysical settings. My main i
 - **Numerical methods:** how numerical dissipation and the choice of scheme affect simulations of MHD turbulence and reconnection.
 - **Mathematical aspects of fluid dynamics:** questions such as Lagrangian chaos, spontaneous stochasticity, and reduced order turbulence modelling.
 
-I combine high-resolution simulations with pen-and-paper calculations, using custom codes alongside open-source ones such as Dedalus, the Pencil Code, and the Athena family (A++,AK,APK).
+I combine high-resolution simulations with pen-and-paper calculations, using custom codes alongside open-source ones such as Dedalus, the Pencil Code, and the Athena family (A++, AK, APK).
 
 For specific papers, see [Publications](/publications/).
