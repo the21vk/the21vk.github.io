@@ -8,10 +8,12 @@ aside: False
 
 This is a list of what I use day to day, mostly for running and analysing plasma simulations. It follows the [/uses](https://uses.tech) idea started by [Wes Bos](https://github.com/wesbos/awesome-uses).
 
-## Computer
+## Hardware
 
 - **MacBook Pro 13" (M1, 2020, 16 GB):** my personal machine for writing, coding and analysis.
 - **Dell Latitude 3420 (16 GB, [Linux Mint](https://linuxmint.com/)):** my work laptop. It stays docked in the office, and I work on it remotely through an SSH tunnel and [VS Code Server](https://code.visualstudio.com/docs/remote/vscode-server).
+- **Mouse:** Logitech M720 Triathlon
+- **Keyboard:** Keychron K4 (Version 1)
 
 The heavy simulation runs go to the clusters below over SSH.
 
