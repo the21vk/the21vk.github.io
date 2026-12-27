@@ -10,12 +10,12 @@ aside: False
 
 **[5]** **As a matter of reconstruction -- varying the magnetic Prandtl number in implicit large eddy simulations**  
   Vinay Kumar and Philipp Grete  
-  To be submitted to *The Astrophysical Journal*, 2026  
+  Under review in *The Astrophysical Journal*, 2026  
   [arXiv](https://arxiv.org/abs/2610.41493)
 
 **[4]** **Evolutionary tracks and isochrones of the inverse Hall cascade**  
   Axel Brandenburg and Vinay Kumar  
-  Submitted to *Journal of Plasma Physics*, 2026  
+  Under review in *Journal of Plasma Physics*, 2026  
   [arXiv](https://arxiv.org/abs/2610.40092)
 
 ## Accepted And Published
