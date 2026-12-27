@@ -1,0 +1,70 @@
+# BibTeX entries shown on the Publications page with
+#   {% include bibtex.html key="..." %}
+# When a preprint is published, change @misc to @article and add the journal details.
+
+kumar2026reconstruction: |
+  @misc{kumar2026reconstruction,
+    author        = {Kumar, Vinay and Grete, Philipp},
+    title         = {As a matter of reconstruction -- varying the magnetic {Prandtl} number in implicit large eddy simulations},
+    year          = {2026},
+    eprint        = {2610.41493},
+    archivePrefix = {arXiv},
+    primaryClass  = {astro-ph.GA},
+    url           = {https://arxiv.org/abs/2610.41493}
+  }
+
+brandenburg2026hall: |
+  @misc{brandenburg2026hall,
+    author        = {Brandenburg, Axel and Kumar, Vinay},
+    title         = {Evolutionary tracks and isochrones of the inverse {Hall} cascade},
+    year          = {2026},
+    eprint        = {2610.40092},
+    archivePrefix = {arXiv},
+    primaryClass  = {physics.plasm-ph},
+    url           = {https://arxiv.org/abs/2610.40092}
+  }
+
+kumar2026plasmoid: |
+  @article{kumar2026plasmoid,
+    author        = {Kumar, Vinay and Brandenburg, Axel},
+    title         = {Magnetic {Prandtl} number dependence of plasmoid-mediated reconnection},
+    journal       = {Journal of Plasma Physics},
+    year          = {2026},
+    volume        = {92},
+    number        = {6},
+    pages         = {E158},
+    doi           = {10.1017/S0022377826102566},
+    eprint        = {2605.18946},
+    archivePrefix = {arXiv},
+    primaryClass  = {physics.plasm-ph}
+  }
+
+kumar2025closure: |
+  @article{kumar2025closure,
+    author        = {Kumar, Vinay and Nityananda, Rajaram and Samuel, Joseph},
+    title         = {Closure invariants for polarised radio interferometric observations: a graph theoretical approach},
+    journal       = {Journal of Astrophysics and Astronomy},
+    year          = {2025},
+    volume        = {46},
+    number        = {2},
+    pages         = {56},
+    doi           = {10.1007/s12036-025-10081-9},
+    eprint        = {2407.00583},
+    archivePrefix = {arXiv},
+    primaryClass  = {astro-ph.IM}
+  }
+
+kumar2025tearing: |
+  @article{kumar2025tearing,
+    author        = {Kumar, Vinay and Bhat, Pallavi},
+    title         = {Three-dimensional tearing instability of flux-tube-like magnetic fields},
+    journal       = {Journal of Plasma Physics},
+    year          = {2025},
+    volume        = {91},
+    number        = {4},
+    pages         = {E99},
+    doi           = {10.1017/S0022377825100494},
+    eprint        = {2412.10065},
+    archivePrefix = {arXiv},
+    primaryClass  = {physics.plasm-ph}
+  }

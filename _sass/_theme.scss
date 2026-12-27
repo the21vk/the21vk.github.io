@@ -613,3 +613,52 @@ pre code {
     }
   }
 }
+
+
+// BibTeX entries on the Publications page
+.bibtex {
+  margin: -1.2rem 0 1.6rem;
+  summary {
+    display: inline-block;
+    color: $captionColour;
+    font-size: .9rem;
+    cursor: pointer;
+    &::before {
+      content: "+ ";
+    }
+    &:hover {
+      color: $hoverColour;
+    }
+  }
+  &[open] summary::before {
+    content: "\2212\00a0";
+  }
+}
+
+.bibtex__body {
+  position: relative;
+}
+
+.typeset .bibtex pre {
+  margin: .5rem 0 0;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  background: $codeBackgroundColour;
+  color: $bodyColour;
+  font-size: .75rem;
+  line-height: 1.6;
+}
+
+.typeset .bibtex__copy {
+  position: absolute;
+  top: .5rem;
+  right: .5rem;
+  margin: 0;
+  padding: .15rem .7rem;
+  border-radius: 1rem;
+  font-size: .75rem;
+  &[hidden] {
+    display: none;
+  }
+}

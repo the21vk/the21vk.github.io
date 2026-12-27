@@ -46,6 +46,7 @@
   caption: >-
     Bright, elongated current sheets with lines showing the direction of the
     field around them. Sheets like these are where reconnection takes place.
+    Simulated with [Athena++](https://github.com/PrincetonUniversity/athena).
   tags: [Research, Plasma physics, Reconnection, Simulation]
 
 - id: current-density-slice
@@ -56,6 +57,7 @@
   caption: >-
     Current density in a two-dimensional slice through a three-dimensional
     simulation. The strongest currents gather in thin, folded sheets.
+    Simulated with [Athena++](https://github.com/PrincetonUniversity/athena).
   tags: [Research, Plasma physics, Turbulence, Simulation]
 
 - id: nozzle
