@@ -39,7 +39,7 @@ The heavy simulation runs go to the clusters below over SSH.
 
 ## Research toolchain
 
-- **Languages:** Fortran, C/C++, Python
+- **Languages:** C/C++, Fortran, Python
 - **Visualisation:** [ParaView](https://www.paraview.org/) for 3D fields; Python and Jupyter for everything else
 - **Writing:** [MacTeX](https://www.tug.org/mactex/) and [Quarto](https://quarto.org/)
 - **Version control:** [Git](https://git-scm.com/), the [GitHub CLI](https://cli.github.com/) and Subversion
@@ -52,7 +52,7 @@ The heavy simulation runs go to the clusters below over SSH.
 - **Notes and planning:** [Notion](https://www.notion.so/) and [Notion Calendar](https://www.notion.so/product/calendar)
 - **Slides and posters:** Keynote
 - **Communication:** [Element](https://element.io/) (Matrix), [Discord](https://discord.com/)
-- **Audio and video:** [REAPER](https://www.reaper.fm/), Logic Pro, GarageBand, Final Cut Pro and [VLC](https://www.videolan.org/vlc/)
+- **Audio and video:** [REAPER](https://www.reaper.fm/), Logic Pro, GarageBand and [VLC](https://www.videolan.org/vlc/)
 - **Hardware tinkering:** [Arduino IDE](https://www.arduino.cc/en/software)
 
 ## Utilities
