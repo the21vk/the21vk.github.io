@@ -12,6 +12,52 @@
 #   tags     any list; the filter buttons are built from these
 #            ("Research" and "Teaching" always come first)
 
+- id: plasmoid-sheet
+  title: Plasmoids in a current sheet
+  image: /assets/images/Plasmoid-sheet.jpg
+  poster: /assets/visualisations/plasmoid-sheet-thumb.jpg
+  alt: A thin bright horizontal current sheet broken up by round magnetic islands
+  caption: >-
+    A long, thin current sheet is unstable and breaks up into a chain of
+    magnetic islands, or plasmoids, which help reconnection go faster.
+    From our paper on how plasmoid-mediated reconnection depends on the magnetic
+    Prandtl number, [Kumar and Brandenburg (2026)](https://arxiv.org/abs/2605.18946).
+    Simulated with the [Pencil Code](https://pencil-code.org/).
+  tags: [Research, Plasma physics, Reconnection, Simulation]
+
+- id: current-density-vortices
+  title: Current density in a turbulent plasma
+  image: /assets/images/jz_bare.png
+  poster: /assets/visualisations/current-density-vortices-thumb.jpg
+  alt: Red and blue swirling filaments wrapped around many round vortices with bright cores
+  caption: >-
+    Current density, with red and blue marking opposite signs. Round,
+    long-lived structures sit in a background of fine, tangled filaments.
+    From our paper on the inverse Hall cascade,
+    [Brandenburg and Kumar (2026)](https://arxiv.org/abs/2610.40092).
+    Simulated with the [Pencil Code](https://pencil-code.org/).
+  tags: [Research, Plasma physics, Turbulence, Simulation]
+
+- id: current-sheet-field-lines
+  title: Field lines around a current sheet
+  image: /assets/images/pasted-movie.png
+  poster: /assets/visualisations/current-sheet-field-lines-thumb.jpg
+  alt: Bright elongated current sheets with white arrowed lines curving around them
+  caption: >-
+    Bright, elongated current sheets with lines showing the direction of the
+    field around them. Sheets like these are where reconnection takes place.
+  tags: [Research, Plasma physics, Reconnection, Simulation]
+
+- id: current-density-slice
+  title: Slice through a tangle of current sheets
+  image: /assets/images/current_density_yz_slice_x_-0.29114583134651184_cropped.png
+  poster: /assets/visualisations/current-density-slice-thumb.jpg
+  alt: Thin bright blue filaments of current density folded across a dark background
+  caption: >-
+    Current density in a two-dimensional slice through a three-dimensional
+    simulation. The strongest currents gather in thin, folded sheets.
+  tags: [Research, Plasma physics, Turbulence, Simulation]
+
 - id: nozzle
   title: Supersonic flow through a de Laval nozzle
   video: /assets/visualisations/nozzle.mp4
@@ -72,49 +118,3 @@
     the field gets strong enough. Particles moving too closely along the field,
     inside the "loss cone", escape through the ends.
   tags: [Teaching, Plasma physics, Animation]
-
-- id: plasmoid-sheet
-  title: Plasmoids in a current sheet
-  image: /assets/images/Plasmoid-sheet.jpg
-  poster: /assets/visualisations/plasmoid-sheet-thumb.jpg
-  alt: A thin bright horizontal current sheet broken up by round magnetic islands
-  caption: >-
-    A long, thin current sheet is unstable and breaks up into a chain of
-    magnetic islands, or plasmoids, which help reconnection go faster.
-    From our paper on how plasmoid-mediated reconnection depends on the magnetic
-    Prandtl number, [Kumar and Brandenburg (2026)](https://arxiv.org/abs/2605.18946).
-    Simulated with the [Pencil Code](https://pencil-code.org/).
-  tags: [Research, Plasma physics, Reconnection, Simulation]
-
-- id: current-density-vortices
-  title: Current density in a turbulent plasma
-  image: /assets/images/jz_bare.png
-  poster: /assets/visualisations/current-density-vortices-thumb.jpg
-  alt: Red and blue swirling filaments wrapped around many round vortices with bright cores
-  caption: >-
-    Current density, with red and blue marking opposite signs. Round,
-    long-lived structures sit in a background of fine, tangled filaments.
-    From our paper on the inverse Hall cascade,
-    [Brandenburg and Kumar (2026)](https://arxiv.org/abs/2610.40092).
-    Simulated with the [Pencil Code](https://pencil-code.org/).
-  tags: [Research, Plasma physics, Turbulence, Simulation]
-
-- id: current-sheet-field-lines
-  title: Field lines around a current sheet
-  image: /assets/images/pasted-movie.png
-  poster: /assets/visualisations/current-sheet-field-lines-thumb.jpg
-  alt: Bright elongated current sheets with white arrowed lines curving around them
-  caption: >-
-    Bright, elongated current sheets with lines showing the direction of the
-    field around them. Sheets like these are where reconnection takes place.
-  tags: [Research, Plasma physics, Reconnection, Simulation]
-
-- id: current-density-slice
-  title: Slice through a tangle of current sheets
-  image: /assets/images/current_density_yz_slice_x_-0.29114583134651184_cropped.png
-  poster: /assets/visualisations/current-density-slice-thumb.jpg
-  alt: Thin bright blue filaments of current density folded across a dark background
-  caption: >-
-    Current density in a two-dimensional slice through a three-dimensional
-    simulation. The strongest currents gather in thin, folded sheets.
-  tags: [Research, Plasma physics, Turbulence, Simulation]
