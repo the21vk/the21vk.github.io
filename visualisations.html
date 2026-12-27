@@ -27,7 +27,7 @@ aside: False
   {% for item in items %}
   <section class="viz-card" id="{{ item.id }}" data-tags="{% for tag in item.tags %}{{ tag | slugify }} {% endfor %}">
     {% if item.video %}
-      <video class="viz-card__media" controls playsinline preload="none" poster="{{ item.poster | relative_url }}" aria-label="{{ item.alt | escape }}">
+      <video class="viz-card__media" controls playsinline{% if item.loop %} loop{% endif %} preload="none" poster="{{ item.poster | relative_url }}" aria-label="{{ item.alt | escape }}">
         <source src="{{ item.video | relative_url }}" type="video/mp4">
         <a href="{{ item.video | relative_url }}">Download the video</a>
       </video>
