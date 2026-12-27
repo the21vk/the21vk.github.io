@@ -1,8 +1,9 @@
 ---
 title: Publications
 subtitle: Papers, preprints, and research articles
-feature_image: "/assets/images/current_density_yz_slice_x_-0.29114583134651184_cropped.png"
-excerpt: "Publications and preprints."
+feature_image: "/assets/images/banners/current-density-slice.jpg"
+image: "/assets/images/share/current-density-slice.jpg"
+excerpt: "Papers and preprints by Vinay Kumar on magnetic reconnection, MHD turbulence, the inverse Hall cascade and radio interferometry."
 aside: False
 ---
 
@@ -18,12 +19,12 @@ aside: False
   Under review in *Journal of Plasma Physics*, 2026  
   [arXiv](https://arxiv.org/abs/2610.40092)
 
-## Accepted And Published
+## Published
 
 **[3]** **Magnetic Prandtl number dependence of plasmoid-mediated reconnection**  
   Vinay Kumar and Axel Brandenburg  
-  *Journal of Plasma Physics*, accepted, 2026  
-  [arXiv](https://arxiv.org/abs/2605.18946)
+  *Journal of Plasma Physics*, 92, E158, 2026  
+  [Journal](https://doi.org/10.1017/S0022377826102566) · [arXiv](https://arxiv.org/abs/2605.18946)
 
 **[2]** **Closure invariants for polarised radio interferometric observations: a graph theoretical approach**  
   Vinay Kumar, Rajaram Nityananda, and Joseph Samuel  

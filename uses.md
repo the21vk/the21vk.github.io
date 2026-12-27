@@ -1,8 +1,9 @@
 ---
 title: Uses
 subtitle: The hardware, software and tools I use for research and everything else
-feature_image: "/assets/images/current_density_yz_slice_x_-0.29114583134651184_cropped.png"
-excerpt: "Hardware, software and tools I use day to day."
+feature_image: "/assets/images/banners/nozzle-startup.jpg"
+image: "/assets/images/share/nozzle-startup.jpg"
+excerpt: "The hardware, HPC clusters, software and tools Vinay Kumar uses for running and analysing plasma simulations."
 aside: False
 ---
 

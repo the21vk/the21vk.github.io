@@ -134,9 +134,9 @@ body {
 
 .footer {
   background: $headingColour;
-  color: $captionColour;
+  color: $footerTextColour;
   a {
-    color: $captionColour;
+    color: $footerTextColour;
     &:hover {
       color: $backgroundColour;
     }
@@ -146,6 +146,7 @@ body {
   }
   .small {
     padding-top: 0;
+    color: inherit;
   }
 }
 

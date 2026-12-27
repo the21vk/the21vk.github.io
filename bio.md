@@ -1,7 +1,8 @@
 ---
 title: Bio
-feature_image: "/assets/images/jz_bare.png"
-excerpt: "Short biography of Vinay Kumar."
+feature_image: "/assets/images/banners/current-density-vortices.jpg"
+image: "/assets/images/share/current-density-vortices.jpg"
+excerpt: "Short biography and CV of Vinay Kumar, PhD student in astrophysical fluid dynamics and plasma physics at ICTS-TIFR, Bengaluru."
 aside: False
 ---
 
