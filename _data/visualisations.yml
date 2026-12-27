@@ -1,0 +1,77 @@
+# Items on the Visualisations page, shown in this order.
+#
+# To add one, put the files in assets/visualisations/ and copy an entry below.
+#   id       short unique name; gives a direct link, /visualisations/#id
+#   title    heading on the card
+#   video    path to an .mp4 (H.264), or
+#   image    path to the full-size figure
+#   poster   still shown on the card (16:9, about 1280px wide)
+#   alt      description of the picture for screen readers
+#   caption  a sentence or two; Markdown works
+#   tags     any list; the filter buttons are built from these
+#            ("Research" and "Teaching" always come first)
+
+- id: nozzle
+  title: Supersonic flow through a de Laval nozzle
+  video: /assets/visualisations/nozzle.mp4
+  poster: /assets/visualisations/nozzle-poster.jpg
+  alt: Simulation of gas accelerating through a de Laval nozzle and leaving as a supersonic jet, coloured by Mach number
+  caption: >-
+    Gas speeds up as the channel narrows, reaches the speed of sound near the
+    throat, and keeps accelerating as the channel widens again. The criss-cross
+    pattern in the jet is made of shocks. Colour shows the Mach number, from an
+    axisymmetric simulation with [RIOT](https://lanl.github.io/riot).
+  tags: [Teaching, Fluid dynamics, Simulation]
+
+- id: circle-to-shm
+  title: From circular motion to simple harmonic motion
+  video: /assets/visualisations/circle-to-shm.mp4
+  poster: /assets/visualisations/circle-to-shm-poster.jpg
+  alt: Animation of a point moving around a circle and its projection tracing out a sine wave
+  caption: >-
+    The shadow of a point moving steadily around a circle traces out a sine
+    wave. Its acceleration always points opposite to its displacement, which is
+    the same equation a mass on a spring obeys.
+  tags: [Teaching, Mechanics, Animation]
+
+- id: plasmoid-sheet
+  title: Plasmoids in a current sheet
+  image: /assets/images/Plasmoid-sheet.jpg
+  poster: /assets/visualisations/plasmoid-sheet-thumb.jpg
+  alt: A thin bright horizontal current sheet broken up by round magnetic islands
+  caption: >-
+    A long, thin current sheet is unstable and breaks up into a chain of
+    magnetic islands, or plasmoids, which help reconnection go faster.
+  tags: [Research, Reconnection, Simulation]
+
+- id: current-density-vortices
+  title: Current density in a turbulent plasma
+  image: /assets/images/jz_bare.png
+  poster: /assets/visualisations/current-density-vortices-thumb.jpg
+  alt: Red and blue swirling filaments wrapped around many round vortices with bright cores
+  caption: >-
+    Current density, with red and blue marking opposite signs. Round,
+    long-lived structures sit in a background of fine, tangled filaments.
+    From our paper on the inverse Hall cascade,
+    [Brandenburg and Kumar (2026)](https://arxiv.org/abs/2610.40092).
+  tags: [Research, Turbulence, Simulation]
+
+- id: current-sheet-field-lines
+  title: Field lines around a current sheet
+  image: /assets/images/pasted-movie.png
+  poster: /assets/visualisations/current-sheet-field-lines-thumb.jpg
+  alt: Bright elongated current sheets with white arrowed lines curving around them
+  caption: >-
+    Bright, elongated current sheets with lines showing the direction of the
+    field around them. Sheets like these are where reconnection takes place.
+  tags: [Research, Reconnection, Simulation]
+
+- id: current-density-slice
+  title: Slice through a tangle of current sheets
+  image: /assets/images/current_density_yz_slice_x_-0.29114583134651184_cropped.png
+  poster: /assets/visualisations/current-density-slice-thumb.jpg
+  alt: Thin bright blue filaments of current density folded across a dark background
+  caption: >-
+    Current density in a two-dimensional slice through a three-dimensional
+    simulation. The strongest currents gather in thin, folded sheets.
+  tags: [Research, Turbulence, Simulation]

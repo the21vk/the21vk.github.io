@@ -1,0 +1,46 @@
+---
+title: Visualisations
+subtitle: Videos and figures from my research, and some made for teaching
+permalink: /visualisations/
+feature_image: "/assets/visualisations/nozzle-banner.jpg"
+excerpt: "Videos and figures from research simulations, and animations for teaching physics."
+aside: False
+---
+{% comment %} Content lives in _data/visualisations.yml. {% endcomment %}
+{% assign items = site.data.visualisations %}
+{% assign tags = "Research,Teaching" | split: "," %}
+{% assign topics = "" | split: "," %}
+{% for item in items %}{% assign topics = topics | concat: item.tags %}{% endfor %}
+{% assign topics = topics | uniq | sort %}
+{% assign tags = tags | concat: topics | uniq %}
+
+<div class="viz-filter" role="group" aria-label="Filter by tag" hidden>
+  <button type="button" class="viz-tag" data-tag="" aria-pressed="true">All <span class="viz-tag__count">{{ items | size }}</span></button>
+  {% for tag in tags %}
+    {% assign count = 0 %}
+    {% for item in items %}{% if item.tags contains tag %}{% assign count = count | plus: 1 %}{% endif %}{% endfor %}
+    {% if count > 0 %}<button type="button" class="viz-tag" data-tag="{{ tag | slugify }}" aria-pressed="false">{{ tag }} <span class="viz-tag__count">{{ count }}</span></button>{% endif %}
+  {% endfor %}
+</div>
+
+<div class="viz-grid">
+  {% for item in items %}
+  <section class="viz-card" id="{{ item.id }}" data-tags="{% for tag in item.tags %}{{ tag | slugify }} {% endfor %}">
+    {% if item.video %}
+      <video class="viz-card__media" controls playsinline preload="none" poster="{{ item.poster | relative_url }}" aria-label="{{ item.alt | escape }}">
+        <source src="{{ item.video | relative_url }}" type="video/mp4">
+        <a href="{{ item.video | relative_url }}">Download the video</a>
+      </video>
+    {% else %}
+      <a class="viz-card__link" href="{{ item.image | relative_url }}" title="View full size">
+        <img class="viz-card__media" src="{{ item.poster | default: item.image | relative_url }}" alt="{{ item.alt | escape }}" loading="lazy" width="1280" height="720">
+      </a>
+    {% endif %}
+    <h2 class="viz-card__title">{{ item.title }}</h2>
+    <div class="viz-card__caption">{{ item.caption | markdownify }}</div>
+    <p class="viz-card__tags">{% for tag in item.tags %}<a href="?tag={{ tag | slugify }}" data-tag="{{ tag | slugify }}">{{ tag }}</a>{% endfor %}</p>
+  </section>
+  {% endfor %}
+</div>
+
+<script src="{{ "/assets/scripts/visualisations.js" | relative_url }}" defer></script>
